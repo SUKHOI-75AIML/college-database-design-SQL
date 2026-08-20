@@ -1,0 +1,45 @@
+1. COUNT()
+COUNT() is used to count the number of records in a table.
+
+Example:
+SELECT COUNT(*) FROM students;
+
+
+2. AVG()
+AVG() calculates the average value of a numeric column.
+
+Example:
+SELECT AVG(cgpa) FROM students;
+
+
+3. MAX()
+MAX() returns the highest value from a column.
+
+Example:
+SELECT MAX(cgpa) FROM students;
+
+
+4. MIN()
+MIN() returns the lowest value from a column.
+
+Example:
+SELECT MIN(cgpa) FROM students;
+
+
+5. SUM()
+SUM() calculates the total of numeric values in a column.
+
+Example:
+SELECT SUM(cgpa) FROM students;
+
+
+GROUP BY:
+GROUP BY is used to arrange records into groups based on a column.
+For example, students can be grouped according to their department
+to find the number of students or average CGPA in each department.
+
+
+LEARNING OUTCOME:
+This demonstrates how a college database can be organized
+using tables and how SQL can be used to retrieve, filter, count,
+and analyze student data.
